@@ -5,11 +5,7 @@
 **Team:**
 
 Bojian Wang
-
 Kevin Patel
-
 Mei Sun
-
 Parth Bhradwaj
-
 Suyash Soniminde
