@@ -29,6 +29,7 @@ Volunteer's can get green credits if they do particular tasks set up by the admi
 Retailer's can provide the information about their products and any additional information like contact details , website details for the users to see and interact with.
 
 
+
 # Epics
 ## Account registration & management - User & & Volunteer 
 Users, volunteers and retailers can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile and check their green credits.
