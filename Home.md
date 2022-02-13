@@ -1,4 +1,4 @@
-# Welcome to greenCan Wiki!
+### Welcome to greenCan Wiki!
 ***
 
 # High-Level Context Diagram
