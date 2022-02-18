@@ -1,6 +1,6 @@
 # High-Level Context Diagram
 
-![use case diagram (1)](https://user-images.githubusercontent.com/42532908/153780557-73b72aa9-690f-43c7-865f-b5b09ec7cbfc.png)
+![](https://docs.google.com/drawings/d/15jXzy6_WpOuG4F1bBEvfXeoER5w57BYwR6cA1SGExN0/edit)
 
 # User Personas
 ## User
