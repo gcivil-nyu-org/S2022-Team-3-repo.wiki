@@ -2,6 +2,7 @@
 
 ![use case diagram](https://user-images.githubusercontent.com/68130227/154703332-a00ef0db-bcc5-42d8-b9ac-b328ca9b44f6.jpg)
 
+
 # User Personas
 ## User
 Users can register, update and access user profiles on the website.
