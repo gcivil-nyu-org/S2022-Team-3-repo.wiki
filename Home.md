@@ -34,18 +34,18 @@ Users and volunteers can register on our website by providing a username and pas
    * As a user or volunteer, I want to be able to reset my account via email, so that if I forget my password or username, I can get my account back by resetting the password.
    * As a user or volunteer, I want to be able to create, edit, and update my account profile so that I can make changes if my personal information changes.
 
-## Search & Browse information - User
-Users can search and browse the nearby drop-off locations of recyclable items on the recycle module page.
-   * As a user, I want to be able to search the drop-off locations of recyclable items based on the item category so that I can know where I can drop off a specific kind of item.
-   * As a user, I want to be able to find the nearby drop-off locations by using my current location’s information so that I can pick the nearest location to drop off my items.
-   * As a user, I want to be able to browse the information of the drop-off locations such as the location on the map, the distance from my current location, contact information, website, and opening times, so that I will be able to drop off my items in a correct way and time.
-Users can search for items advertisements posted by other users and nearby NGOs for dropping off items on the reuse module page
-   * As a user, I want to be able to search the advertisements posted by other users based on the category of the item I want so that I can find something I need.
-   * As a user, I want to be able to search the nearby NGOs for dropping off items by using my current location’s information so that I can pick a suitable location to donate my stuff.
-   * As a user, I want to be able to browse the information of the nearby NGOs such as the location on the map, the distance from my current location, contact information, website, and opening times, so that I will be able to drop off my items in a correct way and time.
-Users can search for retailers and browse their information
-   * As a user, I want to be able to search for the retailers’ information so that I can find out who is selling the eco-friendly products I want.
-   * As a user, I want to be able to browse the information of the retailers, such as their description, products information, contact information, website, and so forth, so that I can find a correct way to purchase those products.
+## Search drop-off locations - User
+Users can search nearby drop-off locations of recyclables by entering their zip code or based on their current location on the recycle module page.
+   * As a user, I want to type the zip code in a search bar so that I can search nearby drop-off locations
+   * As a user, I want to see various drop-off sites so that I can drop my recyclables at any one of those locations
+   * As a user I want to see the nearby drop-off locations so that I can pick the nearest drop-off location from my specified location
+   * As a user, I want to use my current location so that I can search nearby drop-off locations
+   * As a user, I want to filter the drop-off locations of recyclable items based on the item category so that I can know where I can drop off a specific kind of item.
+   * As a user, I want to browse drop-off locations such as the location on map, the distance from my current location, contact information, website and opening times, so that I will be able to drop off my items in the correct way and time.
+
+## Search retailers - User
+
+## Search donated item - User
 
 ## Make posts for donation - User
 Users can post stuff that they do not need any more on our websites for donation.
