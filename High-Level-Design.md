@@ -1,5 +1,5 @@
 # Deployment Diagram
-![deployment_diagram](https://user-images.githubusercontent.com/42532908/154817636-514651e8-7ab4-40f4-9d45-bd1c485d958f.png)
+![deployment diagram](https://user-images.githubusercontent.com/42532908/154817839-cfb3f2db-3374-475e-8625-ad4560f5e5e5.png)
 
 # Activity Diagram
 
