@@ -19,5 +19,8 @@
 
 ####  Search Retailers
 
-![](search-retailer.jpg)
+![image](https://user-images.githubusercontent.com/90784040/155013379-f6e6062d-8323-4eba-9cfd-6d8fc0f97769.png)
 
+####  Search donated item posts
+
+![image](https://user-images.githubusercontent.com/90784040/155013403-e52039f3-fd53-4b49-aed5-d35ab3fc690e.png)
