@@ -24,3 +24,27 @@
 ####  Search donated item posts
 
 ![image](https://user-images.githubusercontent.com/90784040/155013403-e52039f3-fd53-4b49-aed5-d35ab3fc690e.png)
+
+#### User/Volunteer account registration
+
+![UserVolunteer account registration](https://user-images.githubusercontent.com/67739920/155027438-7d02fa32-78ac-4495-bff8-9e6e7a58e4f8.png)
+
+#### User/Volunteer account login
+
+![UserVolunteer account login](https://user-images.githubusercontent.com/67739920/155027484-dd353d22-e306-4df6-84bc-f60672ea36b2.png)
+
+#### User/Volunteer password reset
+
+![UserVolunteer password reset](https://user-images.githubusercontent.com/67739920/155027536-6d3a621b-b868-4072-9b08-79fa9f5cab64.png)
+
+#### Check green credits for user/volunteer
+
+![Check green credits for UserVolunteer](https://user-images.githubusercontent.com/67739920/155027605-f9020797-38d6-4224-953f-d87abe97f65d.png)
+
+#### Earning green credits for user/volunteer
+
+![Earning green credits for UserVolunteer](https://user-images.githubusercontent.com/67739920/155027670-7db4f38e-dae7-4103-9d68-c83fdb63ce63.png)
+
+
+
+
