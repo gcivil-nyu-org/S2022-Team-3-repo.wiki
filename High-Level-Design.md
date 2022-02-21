@@ -17,5 +17,7 @@
 
 ![search drop-off locations sequence diagram drawio](https://user-images.githubusercontent.com/68130227/155007755-11f3ca88-da4b-4e58-869c-4e62790c2bbe.png)
 
+####  Search Retailers
 
+![](search-retailer.jpg)
 
