@@ -4,7 +4,8 @@
 # Activity Diagram
 
 #### The drop-off activity diagram
-![drop-off activity diagram drawio (2)](https://user-images.githubusercontent.com/68130227/155045911-878a7538-6310-401b-98db-4014f3d9eb7a.png)
+
+![drop-off activity diagram drawio (6)](https://user-images.githubusercontent.com/68130227/155046371-cbda382a-70e4-46ba-9d4e-1bff74318409.png)
 
 # Sequence Diagram
 
@@ -14,7 +15,7 @@
 
 ####  Search drop-off loactions
 
-![drop-off activity diagram drawio (3)](https://user-images.githubusercontent.com/68130227/155046104-abf02100-0763-4daa-8d2a-9c386283bf18.png)
+![search drop-off locations sequence diagram drawio (1)](https://user-images.githubusercontent.com/68130227/155046447-5ff6bbef-5071-478c-8c93-e0e6cd2357f8.png)
 
 ####  Search Retailers
 
