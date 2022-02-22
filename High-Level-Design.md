@@ -47,10 +47,12 @@
 
 
 #### Volunteers Authentication and Management
-![volunteer_new drawio](https://user-images.githubusercontent.com/90818379/155047253-939d9b17-c480-4647-85b4-d17a1815e843.png)
+![vol_admin](https://user-images.githubusercontent.com/90818379/155047558-0859d442-d8aa-4fd8-a061-e209dec71458.png)
+
 
 
 #### Posts moderation by Volunteers
-![volunteer-user drawio](https://user-images.githubusercontent.com/90818379/155047245-72e00cf2-a802-445c-be8f-512a2837d868.png)
+![vol_user](https://user-images.githubusercontent.com/90818379/155047549-b1e0d10c-7fae-4f74-b32e-a011a6236ad4.png)
+
 
 
