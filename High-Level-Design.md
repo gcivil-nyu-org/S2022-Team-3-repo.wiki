@@ -4,8 +4,7 @@
 # Activity Diagram
 
 #### The drop-off activity diagram
-![drop-off activity diagram drawio (1)](https://user-images.githubusercontent.com/68130227/155011360-56efa1db-33b9-4712-9e36-4e14de3b2530.png)
-
+![drop-off activity diagram drawio (2)](https://user-images.githubusercontent.com/68130227/155045911-878a7538-6310-401b-98db-4014f3d9eb7a.png)
 
 # Sequence Diagram
 
