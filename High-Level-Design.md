@@ -23,7 +23,7 @@
 
 ####  Search donated item posts
 
-![image](https://user-images.githubusercontent.com/90784040/155265634-58167f86-6eaa-48fc-a428-347ccc36990a.png)
+![image](https://user-images.githubusercontent.com/90784040/155265805-a85b0dfd-8548-4fe5-942a-e89e6ef2098d.png)
 
 #### User/Volunteer account registration
 
