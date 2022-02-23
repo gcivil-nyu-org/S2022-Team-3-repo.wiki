@@ -19,11 +19,11 @@
 
 ####  Search Retailers
 
-![image](https://user-images.githubusercontent.com/90784040/155265076-d0a16d08-7fe7-456d-80ee-b302f8513132.png)
+![image](https://user-images.githubusercontent.com/90784040/155265608-89b231d2-222b-4def-8749-e2a88c526145.png)
 
 ####  Search donated item posts
 
-![image](https://user-images.githubusercontent.com/90784040/155265090-c75cade3-3617-496b-bd63-8f7ce88f0e23.png)
+![image](https://user-images.githubusercontent.com/90784040/155265634-58167f86-6eaa-48fc-a428-347ccc36990a.png)
 
 #### User/Volunteer account registration
 
